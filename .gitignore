@@ -1,0 +1,13 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Private wallet exports
+*_PRIVATE.csv
+*_PRIVATE.txt
+seed_phrases_PRIVATE.*
+balances_found_PRIVATE.*
+
+# Local output and runtime files
+outputs/
+*.log
+launch-error.txt
+__pycache__/
+*.py[cod]
